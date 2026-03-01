@@ -5,15 +5,19 @@ import 'package:aplikasi_katalog/features/cart/domain/repositories/cart_reposito
 class CartProvider extends ChangeNotifier {
   final CartRepository _repository;
   CartProvider({required CartRepository repository}) : _repository = repository;
+
   List<Product> get items => _repository.getCartItems();
+
   void addItem(Product product) {
     _repository.addItem(product);
     notifyListeners();
-    void removeAll() {
-      _repository.removeAllItems();
-      notifyListeners();
-    }
   }
 
-  bool isInCart(String productId) => _repository.isItemInCart(productId);
+  void removeAll() {
+   _repository.removeAllItems();
+   notifyListeners();
+  }
+
+  bool isInCart(String productId) => 
+  _repository.isItemInCart(productId);
 }
