@@ -1,3 +1,4 @@
+import 'package:aplikasi_katalog/features/cart/domain/entities/product.dart';
 abstract class CartRepository {
   List<Product> getCartItems();
   void addItem(Product product);
