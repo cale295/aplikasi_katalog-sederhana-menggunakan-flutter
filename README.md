@@ -32,6 +32,9 @@ lib/
 │
 ├── features/
 │   └── cart/
+|       ├── data/
+|       |   ├── repositories/
+│       │       └── cart_repository_impl.dart
 │       ├── domain/
 │       │   ├── entities/
 │       │   │   └── product.dart
